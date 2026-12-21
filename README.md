@@ -1,645 +1,242 @@
+# DATA PILOT AI
+## FitMatch — AI-Based Fitness Management System
 
-<div align="center">
+**Engineering Digital Solutions. Transforming Business Operations.**
 
-# 💪 FitMatch
+FitMatch is a web-based fitness management platform designed to connect fitness enthusiasts, professional coaches, and administrators through a centralized digital environment.
 
-### AI-Based Fitness Management System
-
-**A Smarter Way to Manage Your Fitness Journey**
-
-A centralized web-based platform connecting fitness enthusiasts, professional coaches, and administrators through an integrated fitness management experience.
-
-<br>
-
-![PHP](https://img.shields.io/badge/PHP-8.2-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-Frontend-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-Responsive-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-<br>
-
-**Developed by Group CST24**
-
-**Uva Wellassa University of Sri Lanka | 2026**
-
-</div>
+Developed as a software engineering project, FitMatch demonstrates our approach to building modern, scalable and user-focused web applications for the fitness industry.
 
 ---
 
-# 📌 Table of Contents
+## Project Portfolio
 
-1. [Project Overview](#-project-overview)
-2. [Problem Statement](#-problem-statement)
-3. [Aim and Objectives](#-aim-and-objectives)
-4. [Key Features](#-key-features)
-5. [User Roles and Permissions](#-user-roles-and-permissions)
-6. [How the System Works](#-how-the-system-works)
-7. [System Architecture](#-system-architecture)
-8. [Technology Stack](#-technology-stack)
-9. [Database Management](#-database-management)
-10. [Security](#-security)
-11. [Project Structure](#-project-structure)
-12. [Installation and Setup](#-installation-and-setup)
-13. [Expected Outcomes](#-expected-outcomes)
-14. [Screenshots](#-screenshots)
-15. [Future Enhancements](#-future-enhancements)
-16. [Development Methodology](#-development-methodology)
-17. [Development Team](#-development-team)
-18. [Copyright and License](#-copyright-and-license)
-
----
-
-# 🚀 Project Overview
-
-**FitMatch – AI-Based Fitness Management System** is a web-based fitness management platform designed to modernize fitness center operations and improve the overall fitness management experience.
-
-The system provides a centralized environment where clients can explore fitness programs, register online, access workout plans, receive nutrition guidance, monitor fitness progress, and communicate with professional coaches.
-
-FitMatch also provides dedicated dashboards for coaches and administrators, allowing them to manage clients, fitness programs, training activities, and registration processes efficiently.
-
-The platform aims to reduce manual fitness center management activities and provide a more organized, accessible, and technology-driven fitness environment.
-
-### 💡 Our Vision
-
-To create a smarter and more connected fitness ecosystem where clients, coaches, and fitness administrators can manage fitness activities through one integrated digital platform.
-
----
-
-# ❗ Problem Statement
-
-Traditional fitness centers may depend on manual registration processes, paper-based records, and separate communication methods.
-
-These approaches can create several challenges:
-
-- Time-consuming manual registration.
-- Difficulties managing clients and coaches.
-- Limited access to personalized fitness information.
-- Lack of centralized progress monitoring.
-- Inefficient communication between coaches and clients.
-- Difficulty organizing fitness programs and registrations.
-
-### ✅ Proposed Solution
-
-FitMatch addresses these challenges through a centralized web application that integrates fitness program registration, client management, workout planning, nutrition guidance, progress tracking, and communication.
-
----
-
-# 🎯 Aim and Objectives
-
-### Main Aim
-
-To develop a secure and user-friendly web-based fitness management system that connects clients, coaches, and administrators while improving fitness program management, progress monitoring, and communication.
-
-### Specific Objectives
-
-1. Develop a user registration and authentication system.
-2. Provide online fitness program browsing and registration.
-3. Implement coach and client management functionality.
-4. Provide personalized workout and nutrition plan management.
-5. Develop a weekly fitness progress tracking system.
-6. Enable communication between coaches and clients.
-7. Provide an administrative dashboard for centralized management.
-8. Improve the accessibility and efficiency of fitness management activities.
-
----
-
-# ✨ Key Features
-
-| Feature | Description |
+| Project Information | Details |
 |---|---|
-| User Authentication | User registration, login, and session management |
-| Fitness Programs | Browse and explore available fitness programs |
-| Online Registration | Submit fitness program registration details |
-| Client Dashboard | Access personalized fitness information |
-| Coach Dashboard | Manage assigned clients and training activities |
-| Admin Dashboard | Manage users, coaches, programs, and registrations |
-| Workout Management | Manage workout plans and training activities |
-| Nutrition Management | View nutrition plans and dietary information |
-| Progress Tracking | Record and monitor weekly fitness progress |
-| Messaging System | Communication between coaches and clients |
-| Fitness Recommendations | Support personalized fitness program suggestions |
+| Project | FitMatch |
+| Category | Fitness Technology |
+| Product Type | Web-Based Management System |
+| Development Status | Completed Academic Project |
+| Organization | DataPilot AI |
+| Original Development Team | Group CST24 |
+| Backend | PHP |
+| Database | MySQL |
+| Frontend | HTML5, CSS3, JavaScript, Bootstrap |
 
 ---
 
-# 👥 User Roles and Permissions
+## 01. Project Overview
 
-FitMatch consists of three primary user roles.
+FitMatch provides an integrated digital platform for managing fitness programs, client registrations, workout plans, nutrition information and fitness progress.
 
-| Functionality | Client | Coach | Administrator |
-|---|:---:|:---:|:---:|
-| Register and Login | ✅ | ✅ | ✅ |
-| Browse Fitness Programs | ✅ | According to access | ✅ |
-| Register for Programs | ✅ | According to access | — |
-| Manage Clients | — | ✅ | ✅ |
-| Manage Fitness Programs | — | According to permissions | ✅ |
-| Manage Workout Plans | View | ✅ | — |
-| Manage Nutrition Plans | View | According to permissions | — |
-| Submit Fitness Progress | ✅ | — | — |
-| Monitor Client Progress | — | ✅ | — |
-| Coach–Client Messaging | ✅ | ✅ | — |
-| Approve Registrations | — | — | ✅ |
-| Manage System Users | — | — | ✅ |
+The platform is designed around three primary user roles:
 
-*Access to individual functions depends on the assigned role and system permissions.*
+- **Clients:** Explore fitness programs, register and manage fitness activities.
+- **Coaches:** Manage assigned clients, workout plans and training activities.
+- **Administrators:** Manage users, coaches, fitness programs and registrations.
 
-## 👤 Client Dashboard
+Our objective is to simplify fitness management through a centralized and accessible web application.
 
-Clients can:
+## 02. Core Capabilities
 
-- Create an account and log in.
-- Browse fitness programs.
-- Submit online registration forms.
-- View their assigned fitness information.
-- Access workout plans.
-- View nutrition plans.
-- Record weekly fitness progress.
-- Communicate with assigned coaches.
-
-## 🏋️ Coach Dashboard
-
-Coaches can:
-
-- Access their coach dashboard.
-- View assigned fitness programs.
-- Manage registered clients.
-- Provide workout guidance.
-- Manage client training activities.
-- Monitor client progress.
-- Communicate with clients.
-
-## 🛠️ Administrator Dashboard
-
-Administrators can:
-
-- Manage user accounts.
-- Manage coaches.
-- Manage fitness programs.
-- Review client registrations.
-- Approve registration requests.
-- Monitor system activities.
-- Oversee overall platform operations.
-
----
-
-# 🔄 How the System Works
-
-The following diagram represents the main FitMatch workflow.
-
-```mermaid
-flowchart TD
-    A([Start]) --> B[Open FitMatch]
-    B --> C[User Registration / Login]
-    C --> D{User Role}
-    
-    D -->|Client| E[Client Dashboard]
-    D -->|Coach| F[Coach Dashboard]
-    D -->|Admin| G[Admin Dashboard]
-    
-    E --> H[Browse Fitness Programs]
-    H --> I[Submit Registration]
-    I --> J[Admin Reviews Registration]
-    J --> K{Approved?}
-    
-    K -->|No| L[Registration Pending / Rejected]
-    K -->|Yes| M[Coach Assignment]
-    
-    M --> N[Workout and Nutrition Plans]
-    N --> O[Weekly Progress Tracking]
-    O --> P[Coach Feedback and Messaging]
-    
-    F --> Q[Manage Assigned Clients]
-    Q --> R[Manage Training Activities]
-    R --> P
-    
-    G --> S[Manage Users and Programs]
-    S --> J
-    
-    P --> T([Fitness Management])
-```
-
----
-
-# 🏗️ System Architecture
-
-FitMatch follows a three-layer web application architecture.
-
-```mermaid
-flowchart TB
-    subgraph Presentation["Presentation Layer"]
-        A[Client Interface]
-        B[Coach Interface]
-        C[Admin Interface]
-    end
-
-    subgraph Application["Application Layer"]
-        D[PHP Backend]
-        E[Authentication]
-        F[Program Management]
-        G[Workout and Nutrition]
-        H[Progress and Messaging]
-    end
-
-    subgraph Data["Data Layer"]
-        I[(MySQL Database)]
-    end
-
-    A --> D
-    B --> D
-    C --> D
-
-    D --> E
-    D --> F
-    D --> G
-    D --> H
-
-    E --> I
-    F --> I
-    G --> I
-    H --> I
-```
-
-### Architecture Explanation
-
-| Layer | Technology | Responsibility |
-|---|---|---|
-| Presentation | HTML, CSS, JavaScript, Bootstrap | User interface and interaction |
-| Application | PHP | Backend processing and business logic |
-| Database | MySQL | Data storage and management |
-| Web Server | Apache | Application hosting and PHP execution |
-
----
-
-# 💻 Technology Stack
-
-### Frontend Technologies
-
-| Technology | Purpose |
+| Module | Functionality |
 |---|---|
-| HTML5 | Web page structure |
-| CSS3 | Styling and visual design |
-| JavaScript | Interactive functionality |
-| Bootstrap | Responsive interface components |
+| Authentication | User registration and login |
+| Fitness Programs | Browse and explore programs |
+| Registration | Online program registration |
+| Client Management | Manage client information |
+| Coach Management | Manage coaches and assignments |
+| Workout Management | Manage workout plans |
+| Nutrition Management | Access nutrition information |
+| Progress Tracking | Monitor fitness progress |
+| Messaging | Coach-client communication |
+| Administration | Centralized system management |
 
-### Backend Technologies
+## 03. User Interfaces
 
-| Technology | Purpose |
-|---|---|
-| PHP | Server-side application development |
-| MySQL | Relational database management |
-| Apache | Web server |
+### Client Dashboard
+- Personalized fitness information.
+- Fitness program browsing.
+- Registration management.
+- Workout and nutrition information.
+- Progress monitoring.
 
-### Development Tools
+### Coach Dashboard
+- Assigned client management.
+- Workout plan management.
+- Training activity monitoring.
+- Client progress review.
+- Coach-client communication.
 
-| Tool | Purpose |
-|---|---|
-| Visual Studio Code | Code development |
-| XAMPP | Local development environment |
-| Git | Version control |
-| GitHub | Repository hosting |
-| Draw.io | System diagrams and database design |
+### Administrator Dashboard
+- User account management.
+- Coach management.
+- Fitness program management.
+- Registration approval.
+- Platform administration.
 
----
+## 04. Technology Architecture
 
-# 🗄️ Database Management
-
-FitMatch uses a relational MySQL database named `fitmatch`.
-
-The database contains multiple interconnected tables to manage users, programs, registrations, workout information, nutrition plans, progress records, and communication.
-
-### Main Database Tables
-
-| Table | Purpose |
-|---|---|
-| users | User accounts and roles |
-| user_profile | User profile information |
-| programs | Fitness program information |
-| registrations | Client registration records |
-| registration_details | Additional registration information |
-| coach_programs | Coach-program relationships |
-| workout_plan | Workout plans |
-| workouts | Workout activities |
-| workout_sets | Workout set records |
-| workout_progress | Workout performance records |
-| nutrition_plan | Nutrition information |
-| progress | Client progress records |
-| chat_messages | Communication messages |
-| coach_comments | Coach feedback |
-
-**Database availability:** The SQL database export is not included in this public repository. A separate compatible SQL export is required to recreate the database.
-
----
-
-# 🔐 Security
-
-Security is an important consideration in FitMatch.
-
-Security-related mechanisms and development practices include:
-
-- User authentication.
-- Session-based authentication.
-- Role-based access control.
-- Server-side input validation.
-- Database query protection through prepared statements where implemented.
-- Restricted access to role-specific dashboard functionality.
-- Separation of private database configuration from public source code.
-
-### Security Recommendations
-
-Before deploying FitMatch to a public hosting environment:
-
-- Use secure password hashing with PHP password functions.
-- Enable HTTPS.
-- Implement CSRF protection.
-- Validate and sanitize user input.
-- Configure secure session cookies.
-- Use restricted database accounts instead of unrestricted root access.
-- Protect configuration files and sensitive information.
-- Review authorization checks on every protected backend action.
-
----
-
-# 📁 Project Structure
+FitMatch uses a three-layer web application architecture.
 
 ```text
-FitMatch-AI-Based-Fitness-Management-System/
-│
-├── frontend/
-│   ├── HTML Pages
-│   ├── CSS Files
-│   ├── JavaScript Files
-│   └── Frontend Resources
-│
-├── images/
-│   └── Application Images
-│
-├── Php/
-│   ├── Authentication
-│   ├── Registration
-│   ├── Database Operations
-│   ├── Client Dashboard
-│   ├── Coach Dashboard
-│   ├── Admin Dashboard
-│   └── Other Backend Modules
-│
-├── index.php
-│
-└── README.md
+                 USER INTERFACE
+                       |
+        HTML5 | CSS3 | JavaScript
+                       |
+                 APPLICATION
+                       |
+                  PHP Backend
+                       |
+              BUSINESS LOGIC
+                       |
+                  DATABASE
+                       |
+                  MySQL
 ```
 
-*The structure above is a simplified overview of the repository.*
+## 05. Technology Stack
 
----
+**Frontend**
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
 
-# ⚙️ Installation and Setup
+**Backend**
+- PHP 8.2
 
-Follow the instructions below to run FitMatch on your local machine.
+**Database**
+- MySQL
 
-## Prerequisites
+**Development Environment**
+- Visual Studio Code
+- XAMPP
+- Apache
+- Git
+- GitHub
 
-Install the following:
+## 06. Application Screenshots
 
-- [XAMPP](https://www.apachefriends.org/)
-- [Visual Studio Code](https://code.visualstudio.com/)
-- [Git](https://git-scm.com/)
-- Google Chrome or another modern browser
+The following screenshots demonstrate the application's interface.
 
-## Step 1: Clone the Repository
+### Home Page
 
-Open Terminal and execute:
+![FitMatch Home Page](home-page.png)
+
+### Fitness Programs
+
+![Fitness Programs](programs.png)
+
+### Client Dashboard
+
+![Client Dashboard](client-dashboard.png)
+
+### Coach Dashboard
+
+![Coach Dashboard](coach-dashboard.png)
+
+### Administrator Dashboard
+
+![Admin Dashboard](admin-dashboard.png)
+
+### Registration Interface
+
+![Registration Page](registration-page.png)
+
+## 07. Installation and Execution
+
+### Prerequisites
+
+- XAMPP
+- PHP 8.2
+- MySQL
+- Visual Studio Code
+- Git
+
+### Clone Repository
 
 ```bash
 git clone https://github.com/gayathpathirana/FitMatch-AI-Based-Fitness-Management-System.git
 ```
 
-## Step 2: Move into the Project Directory
+### Configure Project
 
-```bash
-cd FitMatch-AI-Based-Fitness-Management-System
-```
-
-## Step 3: Configure XAMPP
-
-Copy the project folder into the XAMPP `htdocs` directory.
+Move the project directory into the XAMPP `htdocs` folder.
 
 **macOS:**
-
 ```text
 /Applications/XAMPP/xamppfiles/htdocs/
 ```
 
 **Windows:**
-
 ```text
 C:\xampp\htdocs\
 ```
 
-## Step 4: Start the Servers
+### Database Configuration
 
-Open XAMPP and start:
+1. Start Apache and MySQL using XAMPP.
+2. Open `http://localhost/phpmyadmin`.
+3. Create a database named `fitmatch`.
+4. Import the compatible FitMatch SQL database export.
+5. Configure the database connection in `Php/db.php`.
 
-- Apache
-- MySQL
+The SQL database export is not included in this repository.
 
-## Step 5: Create the Database
-
-Open phpMyAdmin:
-
-```text
-http://localhost/phpmyadmin
-```
-
-Create a database named:
-
-```sql
-CREATE DATABASE fitmatch;
-```
-
-Obtain the compatible FitMatch SQL database export separately and import it into the database.
-
-**Important:** The SQL export is not included in this repository. Database-dependent functionality requires the correct database structure and data.
-
-## Step 6: Configure Database Connection
+### Run Application
 
 Open:
-
-```text
-Php/db.php
-```
-
-Configure your local database credentials.
-
-Example:
-
-```php
-<?php
-
-$host = "127.0.0.1";
-$username = "root";
-$password = "YOUR_MYSQL_PASSWORD";
-$database = "fitmatch";
-
-$conn = new mysqli(
-    $host,
-    $username,
-    $password,
-    $database
-);
-
-if ($conn->connect_error) {
-    die("Database connection failed: " . $conn->connect_error);
-}
-
-$conn->set_charset("utf8mb4");
-
-?>
-```
-
-Never publish your real database password in a public repository.
-
-## Step 7: Open FitMatch
-
-Open your browser:
 
 ```text
 http://localhost/FitMatch-AI-Based-Fitness-Management-System/
 ```
 
-If your local folder has a different name, use that folder name in the URL.
+## 08. Development Methodology
 
----
+The original project followed the Waterfall Software Development Methodology.
 
-# 📊 Expected Outcomes
+1. Requirement Analysis
+2. System Design
+3. Implementation
+4. Testing
+5. Deployment Preparation
+6. Maintenance Planning
 
-FitMatch aims to provide:
+## 09. Project Development Team
 
-| Area | Expected Outcome |
-|---|---|
-| Registration | Simplified online program registration |
-| Management | Centralized user and program management |
-| Coaching | Better coach-client coordination |
-| Workout | Organized workout plan management |
-| Nutrition | Accessible nutrition guidance |
-| Progress | Improved fitness progress monitoring |
-| Communication | Integrated messaging |
-| Administration | More efficient administrative operations |
-
----
-
-# 📸 Application Screenshots
-
-The following section can showcase the actual FitMatch application.
-
-**Add your own screenshots to the repository and update the image paths below.**
-
-### Home Page
-![FitMatch Home Page](home-page.png)
-
-### Fitness Programs
-![Fitness Programs](programs.png)
-
-### Client Dashboard
-![Client Dashboard](client-dashboard.png)
-
-### Coach Dashboard
-![Coach Dashboard](coach-dashboard.png)
-
-### Admin Dashboard
-![Admin Dashboard](admin-dashboard.png)
-
-### Registration Page
-![Registration Page](registration-page.png)
-
----
-
-# 🔮 Future Enhancements
-
-The following improvements are considered for future development:
-
-- Advanced AI-based fitness recommendations.
-- Online payment gateway integration.
-- Mobile application development.
-- Advanced fitness analytics and reporting.
-- Attendance tracking.
-- Improved workout performance visualization.
-- Email notifications and reminders.
-- Enhanced mobile responsiveness.
-- Additional security improvements.
-
----
-
-# 🔬 Development Methodology
-
-FitMatch follows the **Waterfall Software Development Methodology**.
-
-The development process consists of six phases:
-
-```mermaid
-flowchart TD
-    A[1. Requirement Definition] --> B[2. System Design]
-    B --> C[3. Implementation]
-    C --> D[4. Testing]
-    D --> E[5. Deployment]
-    E --> F[6. Maintenance]
-```
-
-Each phase provides a structured foundation for the next development stage.
-
----
-
-# 👨‍💻 Development Team
-
-**Group CST24**
-
-Computer Science and Technology  
-Department of Computer Science and Informatics  
-Faculty of Applied Sciences  
-Uva Wellassa University of Sri Lanka
+**Original Development Team — Group CST24**
 
 | Team Member | Responsibility |
 |---|---|
 | K.P.G.D. Pathirana | Main Developer / Full Stack Lead |
-| I.R. Ahamed | Database & Backend Support Developer |
-| M.N.M. Zakee | Frontend Support Developer |
+| I.R. Ahamed | Database & Backend Support |
+| M.N.M. Zakee | Frontend Support |
 
-### Project Information
+**Academic Institution:**  
+Uva Wellassa University of Sri Lanka
 
-| Item | Details |
-|---|---|
-| Project Name | FitMatch – Fitness Management System |
-| Module | CST292-2 |
-| Group | CST24 |
-| Institution | Uva Wellassa University of Sri Lanka |
-| Academic Year | 2026 |
-| Project Type | Web-Based Application |
+**Degree Programme:**  
+BSc (Hons) Computer Science and Technology
 
----
+## 10. Future Development Opportunities
 
-# 📜 Copyright and License
+Potential enhancements include:
 
-**Copyright © 2026 Group CST24. All Rights Reserved.**
+- Advanced AI-powered fitness recommendations.
+- Online payment integration.
+- Mobile application development.
+- Advanced fitness analytics.
+- Automated notifications.
+- Enhanced security.
+- Improved reporting functionality.
 
-FitMatch – AI-Based Fitness Management System is an academic group project developed by students of the Computer Science and Technology degree programme at Uva Wellassa University of Sri Lanka.
+## 11. Organization
 
-The source code, project documentation, design materials, and other original project assets are provided for academic and portfolio demonstration purposes.
+### DATA PILOT AI
 
-No part of this project may be copied, redistributed, modified, or used for commercial purposes without appropriate permission from the respective project contributors.
+DataPilot AI is a technology-focused software development initiative exploring digital solutions through software engineering, artificial intelligence and data-driven technologies.
 
-Third-party libraries, frameworks, and technologies remain the property of their respective owners and are subject to their own licenses.
+Our project portfolio demonstrates practical software development capabilities, technical experimentation and the development of digital products.
 
-For permission or project-related inquiries, please contact the project contributors.
-
----
-
-<div align="center">
-
-### 💪 FitMatch
-
-**Connecting Fitness. Empowering People. Building Healthier Futures.**
-
-Developed with dedication by **Group CST24**
-
-⭐ Thank you for visiting our repository!
-
-</div>
+**Areas of
